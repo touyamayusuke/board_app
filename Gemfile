@@ -36,7 +36,7 @@ gem "bootsnap", require: false
 # Use Active Storage variants [https://guides.rubyonrails.org/active_storage_overview.html#transforming-images]
 # gem "image_processing", "~> 1.2"
 
-gem "bootstrap", "~> 5.3.0"
+gem "bootstrap", "~> 5.3.8"
 gem "sassc-rails", "~> 2.1"
 gem "mini_racer", "0.8.0"
 gem "kaminari"
